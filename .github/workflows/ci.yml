@@ -1,8 +1,14 @@
 name: visible
-on: workflow_dispatch
+on:
+  pull_request:
+    branches: [factory/integration, main]
+  workflow_dispatch:
+permissions: {}
 jobs:
-  test:
+  visible:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - run: python3 visible.py
