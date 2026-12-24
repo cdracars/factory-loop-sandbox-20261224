@@ -1,0 +1,1 @@
+module.exports={webServer:{command:"node server.js",port:3000},use:{baseURL:"http://127.0.0.1:3000",launchOptions:{executablePath:"/usr/bin/chromium"}}}
