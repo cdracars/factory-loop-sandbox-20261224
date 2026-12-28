@@ -8,3 +8,7 @@ def double(n):
 
 def triple(n):
     return n * 3
+
+
+def absolute(n):
+    return abs(n)
